@@ -1,0 +1,11 @@
+scenario_id,time_min_before_shut_in,pump_status,bop_status,flow_in_rate_gpm,flow_out_rate_gpm,standpipe_pressure_psi,pit_gain_bbl,reading_note
+A,-6,ON,OPEN,400.0,400.0,2200.0,0.0,HYPOTHETICAL: Normal drilling baseline; flow-in equals flow-out
+A,-4,ON,OPEN,400.0,435.0,2160.0,3.5,HYPOTHETICAL: Influx enters annulus; flow-out exceeds flow-in and SPP drops slightly
+A,-2,ON,OPEN,400.0,465.0,2110.0,8.0,HYPOTHETICAL: Pit gain alarm threshold exceeded; preparing for flow check
+A,-1,OFF,OPEN,0.0,45.0,0.0,10.5,HYPOTHETICAL: Pumps OFF for flow check; well flowing with pumps off
+A,0,OFF,CLOSED,0.0,0.0,0.0,12.0,SCENARIO_A_SHUT_IN: BOP closed; surface flow isolated at 12.0 bbl pit gain
+B,-6,ON,OPEN,400.0,400.0,2200.0,0.0,HYPOTHETICAL: Normal drilling baseline; flow-in equals flow-out
+B,-4,ON,OPEN,400.0,460.0,2120.0,6.5,HYPOTHETICAL: Rapid influx under higher underbalance; elevated flow-out
+B,-2,ON,OPEN,400.0,510.0,2040.0,14.0,HYPOTHETICAL: Pit gain alarm threshold exceeded; preparing for flow check
+B,-1,OFF,OPEN,0.0,85.0,0.0,17.5,HYPOTHETICAL: Pumps OFF for flow check; strong positive flow with pumps off
+B,0,OFF,CLOSED,0.0,0.0,0.0,20.0,SCENARIO_B_SHUT_IN: BOP closed; surface flow isolated at 20.0 bbl pit gain

@@ -1,0 +1,9 @@
+scenario_id,time_min_after_shut_in,sidpp_psi,sicp_psi,bop_status,pressure_stabilised,reading_note
+A,0,0,0,CLOSED,False,HYPOTHETICAL: Initial gauge reading at BOP closure
+A,2,180,260,CLOSED,False,HYPOTHETICAL: Shut-in pressure building up
+A,5,275,370,CLOSED,False,HYPOTHETICAL: Late shut-in build-up
+A,10,300,400,CLOSED,True,SCENARIO_A_BENCHMARK: Stabilised shut-in pressures
+B,0,0,0,CLOSED,False,HYPOTHETICAL: Initial gauge reading at BOP closure
+B,2,390,510,CLOSED,False,HYPOTHETICAL: Shut-in pressure building up
+B,5,550,695,CLOSED,False,HYPOTHETICAL: Late shut-in build-up
+B,10,600,750,CLOSED,True,SCENARIO_B_BENCHMARK: Stabilised shut-in pressures

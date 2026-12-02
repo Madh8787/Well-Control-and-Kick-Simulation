@@ -1,0 +1,5 @@
+section_id,component_type,description,top_md_ft,bottom_md_ft,length_md_ft,tvd_bottom_ft,bore_diameter_in,tubular_od_in,tubular_id_in,data_status
+SEC_01,casing,Surface/Intermediate Casing (Hypothetical),0,5000,5000,4800,8.681,,,HYPOTHETICAL_EDUCATIONAL
+SEC_02,open_hole,8.5 in Open Hole Section (Hypothetical),5000,11000,6000,10000,8.5,,,HYPOTHETICAL_EDUCATIONAL
+SEC_03,drill_pipe,5.0 in Drill Pipe (Hypothetical),0,10200,10200,9270,,5.0,4.276,HYPOTHETICAL_EDUCATIONAL
+SEC_04,drill_collars,6.5 in Drill Collars (Hypothetical),10200,11000,800,10000,,6.5,2.75,HYPOTHETICAL_EDUCATIONAL

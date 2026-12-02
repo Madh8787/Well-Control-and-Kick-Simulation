@@ -1,0 +1,45 @@
+{
+  "_comment": "EDUCATIONAL SIMULATION ONLY. All data are hypothetical. Not for use in any real well-control operation.",
+  "_scenario": "A \u2014 Base case. Deviated well (MD > TVD) with moderate kick.",
+  "well_name": "EDUCATIONAL_WELL_01",
+  "scenario_id": "A",
+  "well_depths": {
+    "measured_depth_ft": 11000,
+    "true_vertical_depth_ft": 10000,
+    "_note_depth": "TVD is used for hydrostatic, formation pressure and KMW calculations only. MD is used for pipe capacity and pump-stroke calculations."
+  },
+  "mud_properties": {
+    "original_mud_weight_ppg": 10.0,
+    "_note_omw": "Original mud weight in pounds per gallon (ppg) at surface conditions."
+  },
+  "shut_in_pressures": {
+    "sidpp_psi": 300,
+    "sicp_psi": 400,
+    "pressure_stabilised": true,
+    "_note_sidpp": "Stabilised shut-in drillpipe pressure. Used for formation pressure and KMW calculations. Assumed: drillpipe contains only original mud; well fully shut in; no influx in drillpipe.",
+    "_note_sicp": "Shut-in casing pressure. DIAGNOSTIC INPUT ONLY. Not substituted into the KMW formula. SICP > SIDPP because annular influx is lighter than mud, reducing annular hydrostatic head.",
+    "_note_stabilised": "If false, all calculated results will be flagged as PROVISIONAL."
+  },
+  "kill_parameters": {
+    "kill_rate_pressure_psi": 450,
+    "kill_rate_spm": 30,
+    "_note_krp": "Kill Rate Pressure: surface standpipe pressure measured at the selected kill circulation rate (30 SPM) using original mud, representing frictional losses through the circulating system.",
+    "_note_spm": "Pump rate in strokes per minute. Must be the same rate at which KRP was recorded."
+  },
+  "pump": {
+    "pump_output_bbl_per_stroke": 0.1,
+    "pump_output_type": "effective",
+    "_note_pump": "Effective displacement (theoretical liner displacement multiplied by volumetric efficiency). Do NOT mix with theoretical displacement. If theoretical displacement is supplied, volumetric efficiency must be applied separately before computing strokes.",
+    "_note_ceiling": "Pump stroke counts are always rounded UP to the nearest whole stroke."
+  },
+  "kick_data": {
+    "pit_gain_bbl": 12,
+    "_note_pit_gain": "Observed pit gain in barrels at time of shut-in. Used as kick-volume assumption for influx-removal displacement in the Driller's Method first circulation."
+  },
+  "circulation": {
+    "pump_speed_spm": 30,
+    "_note_circ_time": "Circulation time calculated as strokes / SPM represents ACTIVE PUMPING TIME ONLY. It excludes waiting, kill-mud preparation, start-up, shutdown, and all operational interruptions."
+  },
+  "unit_system": "field_units",
+  "_unit_note": "All depths in ft, pressures in psi, mud weight in ppg, volumes in bbl, lengths in ft, diameters in inches."
+}

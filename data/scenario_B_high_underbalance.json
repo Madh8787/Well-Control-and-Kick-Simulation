@@ -1,0 +1,37 @@
+{
+  "_comment": "EDUCATIONAL SIMULATION ONLY. Scenario B: Higher underbalance. Examines effect of larger SIDPP on KMW.",
+  "_scenario": "B \u2014 Higher underbalance. Same geometry as base case; SIDPP doubled, with SICP and pit gain also specified as higher hypothetical scenario inputs.",
+  "well_name": "EDUCATIONAL_WELL_01",
+  "scenario_id": "B",
+  "well_depths": {
+    "measured_depth_ft": 11000,
+    "true_vertical_depth_ft": 10000,
+    "_note_depth": "Same well geometry (MD and TVD) as Scenario A."
+  },
+  "mud_properties": {
+    "original_mud_weight_ppg": 10.0
+  },
+  "shut_in_pressures": {
+    "sidpp_psi": 600,
+    "sicp_psi": 750,
+    "pressure_stabilised": true,
+    "_note_scenario_B": "SIDPP is 600 psi, SICP is 750 psi, and pit gain is 20 bbl. SICP and pit gain are independently specified hypothetical inputs (not calculated from SIDPP via an influx-flow model). Demonstrates sensitivity of KMW, ICP, and FCP to SIDPP."
+  },
+  "kill_parameters": {
+    "kill_rate_pressure_psi": 450,
+    "kill_rate_spm": 30,
+    "_note_krp": "KRP unchanged (surface standpipe pressure measured at the selected kill circulation rate using original mud, representing frictional losses through the circulating system)."
+  },
+  "pump": {
+    "pump_output_bbl_per_stroke": 0.1,
+    "pump_output_type": "effective"
+  },
+  "kick_data": {
+    "pit_gain_bbl": 20,
+    "_note_pit_gain": "Independently specified hypothetical pit gain for Scenario B."
+  },
+  "circulation": {
+    "pump_speed_spm": 30
+  },
+  "unit_system": "field_units"
+}

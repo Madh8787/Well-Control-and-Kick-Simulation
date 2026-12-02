@@ -1,0 +1,5 @@
+interval_id,bore_section_id,bore_type,tubular_section_id,tubular_type,description,top_md_ft,bottom_md_ft,length_md_ft,bore_diameter_in,tubular_od_in,capacity_bbl_per_ft,volume_bbl
+ANN_01,SEC_01,casing,SEC_03,drill_pipe,casing (8.681 in ID) around drill_pipe (5.0 in OD),0.0,5000.0,5000.0,8.681,5.000,0.04892147,244.607349
+ANN_02,SEC_02,open_hole,SEC_03,drill_pipe,open_hole (8.5 in ID) around drill_pipe (5.0 in OD),5000.0,10200.0,5200.0,8.500,5.000,0.04590052,238.682728
+ANN_03,SEC_02,open_hole,SEC_04,drill_collars,open_hole (8.5 in ID) around drill_collars (6.5 in OD),10200.0,11000.0,800.0,8.500,6.500,0.02914319,23.314552
+TOTAL,,annulus_total,,,Total Annular Volume,0.0,11000.0,11000.0,,,,506.604629

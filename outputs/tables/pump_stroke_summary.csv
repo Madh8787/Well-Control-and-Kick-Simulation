@@ -1,0 +1,4 @@
+circulation_stage,volume_bbl,pump_output_bbl_per_stroke,pump_output_type,exact_strokes,rounded_whole_strokes_ceil,pump_speed_spm,active_pumping_time_min
+surface_to_bit_drillstring,187.049344,0.1000,effective,1870.4934,1871,30.0,62.3667
+bit_to_surface_annulus,506.604629,0.1000,effective,5066.0463,5067,30.0,168.9000
+total_well_circulation,693.653973,0.1000,effective,6936.5397,6937,30.0,231.2333

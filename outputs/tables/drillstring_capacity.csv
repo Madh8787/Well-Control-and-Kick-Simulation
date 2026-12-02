@@ -1,0 +1,4 @@
+section_id,component_type,description,top_md_ft,bottom_md_ft,length_md_ft,tubular_od_in,tubular_id_in,capacity_bbl_per_ft,volume_bbl
+SEC_03,drill_pipe,5.0 in Drill Pipe (Hypothetical),0.0,10200.0,10200.0,5.000,4.276,0.01776197,181.172134
+SEC_04,drill_collars,6.5 in Drill Collars (Hypothetical),10200.0,11000.0,800.0,6.500,2.750,0.00734651,5.877210
+TOTAL,drillstring_total,Total Drillstring Internal Volume,0.0,11000.0,11000.0,,,,187.049344
